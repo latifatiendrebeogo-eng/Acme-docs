@@ -5,4 +5,4 @@ Acme IT documentation: helpdesk procedures, troubleshooting guides, and network 
 ## Folders
 - runbooks/ - step-by-step procedures
 - how-to/ - troubleshooting guides
-- network/ - network notes
+
